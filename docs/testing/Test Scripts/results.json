@@ -1,0 +1,1378 @@
+{
+  "BB-01": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-01.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "HTTP 200; navigasi Beranda, Login, Daftar."
+  },
+  "BB-02": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-02-navigasi.png",
+      "Screenshots/Blackbox/BB-02-pengalihan.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        302,
+        "../login.php"
+      ],
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "FAIL",
+    "actual": "Tautan daftar di navigasi: 0; tujuan setelah membuka daftar: /login.php (HTTP akhir 200)."
+  },
+  "BB-03": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-03.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/login.php",
+        302,
+        "user/dashboard.php"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Login demo menuju /user/dashboard.php."
+  },
+  "BB-04": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-04.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/login.php",
+        302,
+        "admin/dashboard.php"
+      ],
+      [
+        "GET",
+        "/admin/dashboard.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Login demo menuju /admin/dashboard.php."
+  },
+  "BB-05": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-05.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        302,
+        "../login.php"
+      ],
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Pesan sandi salah terlihat: True; dashboard mengarah ke /login.php."
+  },
+  "BB-06": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-06.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Kolom invalid: 2; fokus: email; URL /login.php."
+  },
+  "BB-07": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-07-registrasi.png",
+      "Screenshots/Blackbox/BB-07-login.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/register.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/register.php",
+        302,
+        "login.php?registered=1"
+      ],
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/login.php",
+        302,
+        "user/dashboard.php"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Registrasi menuju /login.php?registered=1; akun baru masuk ke /user/dashboard.php."
+  },
+  "BB-08": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-08.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/register.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/register.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Pesan email duplikat: True; jumlah akun dengan email yang sama: 1."
+  },
+  "BB-09": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-09.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/register.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Browser menolak format (typeMismatch=True); akun tersimpan: 0."
+  },
+  "BB-10": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-10-5-karakter.png",
+      "Screenshots/Blackbox/BB-10-6-karakter.png",
+      "Screenshots/Blackbox/BB-10-7-karakter.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/register.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/register.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/register.php",
+        302,
+        "login.php?registered=1"
+      ],
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/register.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/register.php",
+        302,
+        "login.php?registered=1"
+      ],
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Hasil panjang 5, 6, dan 7: ditolak, diterima, diterima."
+  },
+  "BB-11": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-11.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "HTTP 200; 7 tautan menu; URL /user/dashboard.php."
+  },
+  "BB-12": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-12.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        302,
+        "dashboard.php?success=laporan"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/laporan.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Laporan terlihat: True; nilai pemilik/tipe/status: 3/hilang/menunggu."
+  },
+  "BB-13": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-13.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        302,
+        "dashboard.php?success=laporan"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/laporan.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Laporan terlihat: True; nilai pemilik/tipe/status: 3/ditemukan/menunggu."
+  },
+  "BB-14": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-14.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Judul invalid: 1; jumlah laporan sebelum/sesudah: 2/2."
+  },
+  "BB-15": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-15-149-karakter.png",
+      "Screenshots/Blackbox/BB-15-150-karakter.png",
+      "Screenshots/Blackbox/BB-15-151-karakter.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        302,
+        "dashboard.php?success=laporan"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        302,
+        "dashboard.php?success=laporan"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        500,
+        ""
+      ]
+    ],
+    "status": "FAIL",
+    "actual": "149, 150, 151 karakter (tersimpan, HTTP POST): [(True, 302), (True, 302), (False, 500)]; 500 merupakan kegagalan penanganan validasi."
+  },
+  "BB-16": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-16.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        302,
+        "dashboard.php?success=laporan"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/detail.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "ID barang 26; detail HTTP 200; foto dimuat: True."
+  },
+  "BB-17": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-17.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Pesan bukan gambar terlihat: True; laporan tersimpan: False."
+  },
+  "BB-18": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-18-2097151-byte.png",
+      "Screenshots/Blackbox/BB-18-2097152-byte.png",
+      "Screenshots/Blackbox/BB-18-2097153-byte.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        302,
+        "dashboard.php?success=laporan"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        302,
+        "dashboard.php?success=laporan"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Byte/tersimpan/pesan: 2097151/True/tanpa pesan penolakan; 2097152/True/tanpa pesan penolakan; 2097153/False/Foto gagal diunggah."
+  },
+  "BB-31": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-31.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/admin/items.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "HTTP 200; dompet/payung terlihat: [True, True]; menunggu di DB: 2."
+  },
+  "BB-32": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-32-status.png",
+      "Screenshots/Blackbox/BB-32-daftar-user.png",
+      "Screenshots/Blackbox/BB-32-daftar-anonim.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/admin/items.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/admin/items.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        302,
+        "../login.php"
+      ],
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "FAIL",
+    "actual": "Status disetujui; muncul pada daftar User: True; daftar anonim mengarah ke /login.php (ekspektasi publik parsial)."
+  },
+  "BB-33": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-33-status.png",
+      "Screenshots/Blackbox/BB-33-daftar.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/admin/items.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/admin/items.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Status ditolak; hasil pencarian User 0; daftar anonim tidak tersedia (BB-02)."
+  },
+  "BB-19": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-19.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Jumlah hasil 1; judul yang diharapkan terlihat: True."
+  },
+  "BB-20": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-20.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Hasil 0; pesan hasil kosong terlihat: True."
+  },
+  "BB-21": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-21.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "2 kartu; ID dari tautan: [26, 23]; cocok dengan kedua filter: True."
+  },
+  "BB-22": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-22.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/detail.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "URL /user/detail.php?id=26; judul/tipe/lokasi: [True, True, True]; foto dimuat: True."
+  },
+  "BB-23": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-23-demo.png",
+      "Screenshots/Blackbox/BB-23-ayu.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        302,
+        "dashboard.php?success=laporan"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/laporan.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/laporan.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Visibilitas [dompet, buku] untuk User Demo dan Ayu: [[True, False], [False, True]]."
+  },
+  "BB-24": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-24-tombol.png",
+      "Screenshots/Blackbox/BB-24-tujuan.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/detail.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/claim.php",
+        404,
+        ""
+      ]
+    ],
+    "status": "FAIL",
+    "actual": "Tombol menuju /user/claim.php?id=23 (HTTP 404); pengisian dan penyimpanan tidak dapat dilanjutkan."
+  },
+  "BB-25": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-25.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/claim.php",
+        404,
+        ""
+      ]
+    ],
+    "status": "BLOCKED",
+    "actual": "Rute formulir HTTP 404; kolom alasan: 0; validasi kosong BLOCKED karena formulir tidak tersedia."
+  },
+  "BB-26": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-26.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/claims.php",
+        302,
+        "../user/dashboard.php"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "FAIL",
+    "actual": "URL akhir /user/dashboard.php (HTTP 200); akun memiliki satu klaim dari fixture."
+  },
+  "BB-27": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-27-demo.png",
+      "Screenshots/Blackbox/BB-27-ayu.png",
+      "Screenshots/Blackbox/BB-27-admin.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/claims.php",
+        302,
+        "../user/dashboard.php"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/claims.php",
+        302,
+        "../user/dashboard.php"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/claims.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "FAIL",
+    "actual": "demo /user/dashboard.php HTTP 200, alasan terlihat: False/True; ayu /user/dashboard.php HTTP 200, alasan terlihat: True/False; admin /user/claims.php HTTP 200, alasan terlihat: True/True. Perbandingan daftar User terhalang pengalihan."
+  },
+  "BB-28": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-28.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/profil.php",
+        500,
+        ""
+      ]
+    ],
+    "status": "FAIL",
+    "actual": "GET /user/profil.php HTTP 500; halaman profil tidak termuat."
+  },
+  "BB-29": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-29.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/profil.php",
+        500,
+        ""
+      ]
+    ],
+    "status": "BLOCKED",
+    "actual": "HTTP 500; kolom nama: 0; proses simpan BLOCKED sebelum formulir."
+  },
+  "BB-30": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-30.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/admin/dashboard.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "HTTP 200; URL /admin/dashboard.php; menu laporan hadir: 1."
+  },
+  "BB-34": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-34-disetujui.png",
+      "Screenshots/Blackbox/BB-34-ditolak.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/admin/claims.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/admin/claims.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/admin/claims.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/admin/claims.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Klaim/barang setelah keputusan: ['disetujui/selesai', 'ditolak/disetujui']; dua klaim awal berasal dari fixture QA."
+  },
+  "BB-35": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-35-admin.png",
+      "Screenshots/Blackbox/BB-35-form.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/admin/kategori.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/admin/kategori.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "FAIL",
+    "actual": "Kategori dibuat (ID 10) dan tersedia: True; kontrol ubah: 0."
+  },
+  "BB-36": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-36.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/admin/users.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "HTTP 200; baris akun: 3 Ayu Pratama QA ayu.pratama.qa@example.test User 2026-12-12 01:23:04 Hapus."
+  },
+  "BB-37": {
+    "screenshots": [
+      "Screenshots/Blackbox/BB-37-anonim-user.png",
+      "Screenshots/Blackbox/BB-37-anonim-admin.png",
+      "Screenshots/Blackbox/BB-37-user-user.png",
+      "Screenshots/Blackbox/BB-37-user-admin.png",
+      "Screenshots/Blackbox/BB-37-admin-admin.png",
+      "Screenshots/Blackbox/BB-37-admin-user.png",
+      "Screenshots/Blackbox/BB-37-setelah-logout.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/dashboard.php",
+        302,
+        "../login.php"
+      ],
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/admin/dashboard.php",
+        302,
+        "../login.php"
+      ],
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/admin/dashboard.php",
+        302,
+        "../user/dashboard.php"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/admin/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/logout.php",
+        302,
+        "index.php"
+      ],
+      [
+        "GET",
+        "/index.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        302,
+        "../login.php"
+      ],
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "FAIL",
+    "actual": "anonim-user → /login.php; anonim-admin → /login.php; user-user → /user/dashboard.php; user-admin → /user/dashboard.php; admin-admin → /admin/dashboard.php; admin-user → /user/dashboard.php; setelah-logout → /login.php."
+  },
+  "WB-01": {
+    "screenshots": [
+      "Screenshots/Whitebox/WB-01-validasi-1.png",
+      "Screenshots/Whitebox/WB-01-validasi-2.png",
+      "Screenshots/Whitebox/WB-01-validasi-3.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/login.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Cabang server input kosong, format salah, akun tidak ditemukan: [True, True, True]."
+  },
+  "WB-02": {
+    "screenshots": [
+      "Screenshots/Whitebox/WB-02.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/register.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/register.php",
+        302,
+        "login.php?registered=1"
+      ],
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "FAIL",
+    "actual": "Probe mengirim formulir langsung ke validasi PHP; email tidak valid tersimpan: 1; URL /login.php?registered=1."
+  },
+  "WB-03": {
+    "screenshots": [
+      "Screenshots/Whitebox/WB-03-validasi-1.png",
+      "Screenshots/Whitebox/WB-03-validasi-2.png",
+      "Screenshots/Whitebox/WB-03-validasi-3.png",
+      "Screenshots/Whitebox/WB-03-validasi-4.png",
+      "Screenshots/Whitebox/WB-03-validasi-5.png",
+      "Screenshots/Whitebox/WB-03-validasi-6.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/login.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/login.php",
+        302,
+        "user/dashboard.php"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ],
+      [
+        "POST",
+        "/user/tambah-laporan.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Enam validasi wajib dieksekusi di PHP; tetap pada form: [True, True, True, True, True, True]."
+  },
+  "WB-04": {
+    "screenshots": [
+      "Screenshots/Whitebox/WB-04-satu.png",
+      "Screenshots/Whitebox/WB-04-banyak.png",
+      "Screenshots/Whitebox/WB-04-nol.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/cari.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Kartu daftar untuk 0, 1, banyak: 0, 1, 2."
+  },
+  "WB-05": {
+    "screenshots": [
+      "Screenshots/Whitebox/WB-05-tidak-valid.png",
+      "Screenshots/Whitebox/WB-05-tidak-ada.png",
+      "Screenshots/Whitebox/WB-05-ditolak.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/user/detail.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/detail.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/user/detail.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "FAIL",
+    "actual": "tidak-valid HTTP 200: ID laporan tidak valid.; tidak-ada HTTP 200: Laporan tidak ditemukan.; ditolak HTTP 200: Lost&Found Dashboard Laporan Saya Cari Barang Logout Hilang Dompet kulit hitam Kategori: Elektro."
+  },
+  "WB-06": {
+    "screenshots": [
+      "Screenshots/Whitebox/WB-06-user.png",
+      "Screenshots/Whitebox/WB-06-admin.png"
+    ],
+    "requests": [
+      [
+        "GET",
+        "/login.php",
+        302,
+        "user/dashboard.php"
+      ],
+      [
+        "GET",
+        "/user/dashboard.php",
+        200,
+        ""
+      ],
+      [
+        "GET",
+        "/login.php",
+        302,
+        "admin/dashboard.php"
+      ],
+      [
+        "GET",
+        "/admin/dashboard.php",
+        200,
+        ""
+      ]
+    ],
+    "status": "PASS",
+    "actual": "Sesi login aktif diarahkan ke ['/user/dashboard.php', '/admin/dashboard.php']."
+  }
+}

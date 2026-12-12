@@ -1,0 +1,127 @@
+strict digraph "" {
+	graph [bgcolor=white,
+		fontname="DejaVu Sans",
+		fontsize=19,
+		label="User/detail.php · {main}",
+		labelloc=t,
+		pad=.18,
+		rankdir=TB
+	];
+	node [color="#637c95",
+		fillcolor="#eaf2fa",
+		fontcolor="#172c42",
+		fontname="DejaVu Sans",
+		fontsize=10,
+		label="\N",
+		shape=box,
+		style="filled,rounded"
+	];
+	edge [arrowsize=.57,
+		color="#71869b",
+		fontname="DejaVu Sans",
+		fontsize=8
+	];
+	0	[fillcolor="#daf0e5",
+		label="MASUK
+B0
+L3–8",
+		shape=diamond];
+	11	[fillcolor="#daf0e5",
+		label="B11
+L9"];
+	0 -> 11	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	16	[fillcolor="#daf0e5",
+		label="B16
+L10–8"];
+	0 -> 16	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	17	[fillcolor="#daf0e5",
+		label="B17
+L8–12",
+		shape=diamond];
+	11 -> 17	[color="#207853",
+		penwidth=1.5];
+	16 -> 17	[color="#207853",
+		penwidth=1.5];
+	21	[fillcolor="#daf0e5",
+		label="B21
+L13"];
+	17 -> 21	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	23	[fillcolor="#daf0e5",
+		label="B23
+L16–37",
+		shape=diamond];
+	17 -> 23	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	2147483645	[fillcolor="#f4f6f8",
+		label=KELUAR];
+	21 -> 2147483645	[color="#207853",
+		penwidth=1.5];
+	47	[fillcolor="#daf0e5",
+		label="B47
+L38"];
+	23 -> 47	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	49	[fillcolor="#daf0e5",
+		label="B49
+L42–96",
+		shape=diamond];
+	23 -> 49	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	47 -> 2147483645	[color="#207853",
+		penwidth=1.5];
+	63	[fillcolor="#daf0e5",
+		label="B63
+L97–108"];
+	49 -> 63	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	81	[fillcolor="#daf0e5",
+		label="B81
+L108–175",
+		shape=diamond];
+	49 -> 81	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	63 -> 81	[color="#207853",
+		penwidth=1.5];
+	171	[fillcolor="#daf0e5",
+		label="B171
+L176–174"];
+	81 -> 171	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	174	[fillcolor="#daf0e5",
+		label="B174
+L174–180",
+		shape=diamond];
+	81 -> 174	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	171 -> 174	[color="#207853",
+		penwidth=1.5];
+	179	[fillcolor="#daf0e5",
+		label="B179
+L181–190"];
+	174 -> 179	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	186	[fillcolor="#daf0e5",
+		label="B186
+L190–206"];
+	174 -> 186	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	179 -> 186	[color="#207853",
+		penwidth=1.5];
+	186 -> 2147483645	[color="#207853",
+		penwidth=1.5];
+}

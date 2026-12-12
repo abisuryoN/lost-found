@@ -1,0 +1,349 @@
+File,Fungsi,Jalur,Urutan simpul,Kasus,Hasil
+Admin/claims.php,{main},P01,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P02,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B440 → B452 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P03,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B440 → B461 → B466 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P04,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B440 → B461 → B475 → B479 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P05,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B348 → B351 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P06,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B440 → B461 → B475 → B482 → B483 → B663 → B667 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P07,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B348 → B354 → B362 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P08,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B66 → B345 → B348 → B351 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P09,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B348 → B354 → B367 → B389 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P10,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B348 → B354 → B367 → B392 → B400 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P11,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B348 → B354 → B367 → B392 → B405 → B433 → B437 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P12,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B348 → B354 → B367 → B392 → B405 → B414 → B430 → B437 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P13,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B348 → B354 → B367 → B392 → B405 → B414 → B418 → B430 → B437 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P14,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B348 → B354 → B367 → B392 → B405 → B414 → B418 → B426 → B430 → B437 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P15,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B440 → B461 → B475 → B482 → B483 → B663 → B491 → B512 → B517 → B569 → B582 → B631 → B634 → B641 → B644 → B651 → B654 → B663 → B667 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P16,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B440 → B461 → B475 → B482 → B483 → B663 → B491 → B512 → B517 → B569 → B582 → B631 → B634 → B641 → B644 → B653 → B654 → B663 → B667 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P17,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B440 → B461 → B475 → B482 → B483 → B663 → B491 → B512 → B517 → B569 → B582 → B631 → B634 → B643 → B644 → B651 → B654 → B663 → B667 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P18,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B440 → B461 → B475 → B482 → B483 → B663 → B491 → B512 → B517 → B569 → B582 → B633 → B634 → B641 → B644 → B651 → B654 → B663 → B667 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P19,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B440 → B461 → B475 → B482 → B483 → B663 → B491 → B512 → B517 → B580 → B582 → B631 → B634 → B641 → B644 → B651 → B654 → B663 → B667 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P20,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B55 → B345 → B440 → B461 → B475 → B482 → B483 → B663 → B491 → B515 → B517 → B569 → B582 → B631 → B634 → B641 → B644 → B651 → B654 → B663 → B667 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P21,B0 → B16 → B20 → B25 → B30 → B36 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P22,B0 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P23,B0 → B16 → B24 → B25 → B30 → B36 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P24,B0 → B16 → B20 → B25 → B35 → B36 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P25,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B111 → B123 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P26,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B48 → B49 → B58 → B69 → B82 → B105 → B111 → B123 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P27,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B77 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P28,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B99 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P29,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B237 → B273 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P30,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B111 → B130 → B140 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P31,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B111 → B130 → B147 → B158 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P32,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B111 → B130 → B147 → B165 → B175 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P33,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B111 → B130 → B147 → B165 → B182 → B193 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P34,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B111 → B130 → B147 → B165 → B182 → B200 → B211 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P35,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B111 → B130 → B147 → B165 → B182 → B200 → B218 → B236 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P36,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B237 → B240 → B248 → B272 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P37,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B237 → B240 → B253 → B262 → B269 → B272 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P38,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B237 → B240 → B253 → B265 → B269 → B272 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P39,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B237 → B273 → B276 → B284 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P40,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B237 → B273 → B276 → B289 → B310 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P41,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B237 → B273 → B276 → B289 → B313 → B321 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P42,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B237 → B273 → B276 → B289 → B313 → B326 → B335 → B342 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/claims.php,{main},P43,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B44 → B49 → B58 → B69 → B82 → B105 → B237 → B273 → B276 → B289 → B313 → B326 → B338 → B342 → B345 → B440 → B461 → B475 → B482 → B670 → B672 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P01,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B58 → B63 → B78 → B108 → B112 → B125 → B148 → B152 → B205 → B208 → B297 → B299 → KELUAR,BB-04,Terekam
+Admin/dashboard.php,{main},P02,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B112 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P03,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B58 → B63 → B112 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P04,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B112 → B152 → B205 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P05,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B78 → B108 → B112 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P06,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B112 → B152 → B208 → B209 → B290 → B294 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P07,B0 → B22 → B27 → B34 → B39 → B51 → B58 → B63 → B78 → B108 → B112 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P08,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B112 → B125 → B148 → B127 → B134 → B141 → B148 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P09,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B112 → B152 → B208 → B209 → B290 → B217 → B236 → B241 → B290 → B294 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P10,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B112 → B152 → B208 → B209 → B290 → B217 → B239 → B241 → B290 → B294 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P11,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B78 → B108 → B80 → B87 → B94 → B101 → B108 → B112 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P12,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B112 → B125 → B148 → B127 → B131 → B134 → B141 → B148 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P13,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B112 → B125 → B148 → B127 → B134 → B138 → B141 → B148 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P14,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B112 → B125 → B148 → B127 → B134 → B141 → B145 → B148 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P15,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B78 → B108 → B80 → B84 → B87 → B94 → B101 → B108 → B112 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P16,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B78 → B108 → B80 → B87 → B91 → B94 → B101 → B108 → B112 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P17,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B78 → B108 → B80 → B87 → B94 → B98 → B101 → B108 → B112 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P18,B0 → B22 → B27 → B34 → B39 → B46 → B51 → B63 → B78 → B108 → B80 → B87 → B94 → B101 → B105 → B108 → B112 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P19,B0 → B22 → B27 → B39 → B51 → B63 → B112 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/dashboard.php,{main},P20,B0 → B27 → B39 → B51 → B63 → B112 → B152 → B208 → B297 → B299 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P01,B0 → B16 → B32 → B43 → B79 → B157 → B176 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P02,B0 → B16 → B32 → B43 → B79 → B157 → B167 → B176 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P03,B0 → B16 → B32 → B43 → B79 → B157 → B176 → B181 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P04,B0 → B16 → B32 → B43 → B79 → B157 → B176 → B190 → B194 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P05,B0 → B16 → B32 → B43 → B79 → B82 → B85 → B157 → B176 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P06,B0 → B16 → B32 → B43 → B79 → B157 → B176 → B190 → B197 → B198 → B380 → B384 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P07,B0 → B16 → B32 → B43 → B79 → B82 → B88 → B115 → B157 → B176 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P08,B0 → B16 → B32 → B46 → B53 → B79 → B82 → B85 → B157 → B167 → B176 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P09,B0 → B16 → B32 → B43 → B79 → B82 → B88 → B118 → B152 → B154 → B157 → B176 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P10,B0 → B16 → B32 → B43 → B79 → B82 → B88 → B118 → B132 → B149 → B154 → B157 → B176 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P11,B0 → B16 → B32 → B43 → B79 → B82 → B88 → B118 → B132 → B136 → B149 → B154 → B157 → B176 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P12,B0 → B16 → B32 → B43 → B79 → B82 → B88 → B118 → B132 → B136 → B145 → B149 → B154 → B157 → B176 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P13,B0 → B16 → B32 → B43 → B79 → B157 → B176 → B190 → B197 → B198 → B380 → B206 → B217 → B230 → B258 → B263 → B339 → B342 → B349 → B352 → B359 → B362 → B369 → B372 → B380 → B384 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P14,B0 → B16 → B32 → B43 → B79 → B157 → B176 → B190 → B197 → B198 → B380 → B206 → B217 → B230 → B258 → B263 → B339 → B342 → B349 → B352 → B359 → B362 → B371 → B372 → B380 → B384 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P15,B0 → B16 → B32 → B43 → B79 → B157 → B176 → B190 → B197 → B198 → B380 → B206 → B217 → B230 → B258 → B263 → B339 → B342 → B349 → B352 → B361 → B362 → B369 → B372 → B380 → B384 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P16,B0 → B16 → B32 → B43 → B79 → B157 → B176 → B190 → B197 → B198 → B380 → B206 → B217 → B230 → B258 → B263 → B339 → B342 → B351 → B352 → B359 → B362 → B369 → B372 → B380 → B384 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P17,B0 → B16 → B32 → B43 → B79 → B157 → B176 → B190 → B197 → B198 → B380 → B206 → B217 → B230 → B258 → B263 → B341 → B342 → B349 → B352 → B359 → B362 → B369 → B372 → B380 → B384 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P18,B0 → B16 → B32 → B43 → B79 → B157 → B176 → B190 → B197 → B198 → B380 → B206 → B217 → B230 → B261 → B263 → B339 → B342 → B349 → B352 → B359 → B362 → B369 → B372 → B380 → B384 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P19,B0 → B16 → B32 → B43 → B79 → B157 → B176 → B190 → B197 → B198 → B380 → B206 → B228 → B230 → B258 → B263 → B339 → B342 → B349 → B352 → B359 → B362 → B369 → B372 → B380 → B384 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P20,B0 → B16 → B79 → B157 → B176 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P21,B0 → B157 → B176 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P22,B0 → B16 → B32 → B46 → B56 → B71 → B76 → B79 → B157 → B176 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/items.php,{main},P23,B0 → B16 → B32 → B46 → B56 → B74 → B76 → B79 → B157 → B176 → B190 → B197 → B387 → B389 → KELUAR,—,Belum teramati
+Admin/kategori.php,{main},P01,B0 → B127 → B146 → B160 → B164 → B167 → B168 → B201 → B176 → B201 → B205 → B210 → KELUAR,BB-35,Terekam
+Admin/kategori.php,{main},P02,B0 → B16 → B25 → B40 → B64 → B78 → B83 → B86 → B89 → B127 → B137 → B146 → B160 → B164 → B167 → B168 → B201 → B176 → B201 → B205 → B210 → KELUAR,BB-35,Terekam
+Admin/kategori.php,{main},P03,B0 → B127 → B146 → B160 → B167 → B208 → B210 → KELUAR,—,Belum teramati
+Admin/kategori.php,{main},P04,B0 → B127 → B137 → B146 → B160 → B167 → B208 → B210 → KELUAR,—,Belum teramati
+Admin/kategori.php,{main},P05,B0 → B127 → B146 → B151 → B160 → B167 → B208 → B210 → KELUAR,—,Belum teramati
+Admin/kategori.php,{main},P06,B0 → B127 → B146 → B160 → B164 → B167 → B208 → B210 → KELUAR,—,Belum teramati
+Admin/kategori.php,{main},P07,B0 → B16 → B89 → B127 → B146 → B160 → B167 → B208 → B210 → KELUAR,—,Belum teramati
+Admin/kategori.php,{main},P08,B0 → B127 → B146 → B160 → B167 → B168 → B201 → B205 → B210 → KELUAR,—,Belum teramati
+Admin/kategori.php,{main},P09,B0 → B16 → B25 → B37 → B89 → B127 → B146 → B160 → B167 → B208 → B210 → KELUAR,—,Belum teramati
+Admin/kategori.php,{main},P10,B0 → B16 → B89 → B92 → B102 → B127 → B146 → B160 → B167 → B208 → B210 → KELUAR,—,Belum teramati
+Admin/kategori.php,{main},P11,B0 → B16 → B25 → B40 → B61 → B86 → B89 → B127 → B146 → B160 → B167 → B208 → B210 → KELUAR,—,Belum teramati
+Admin/kategori.php,{main},P12,B0 → B16 → B89 → B92 → B105 → B119 → B124 → B127 → B146 → B160 → B167 → B208 → B210 → KELUAR,—,Belum teramati
+Admin/kategori.php,{main},P13,B0 → B16 → B89 → B92 → B105 → B122 → B124 → B127 → B146 → B160 → B167 → B208 → B210 → KELUAR,—,Belum teramati
+Admin/kategori.php,{main},P14,B0 → B16 → B25 → B40 → B64 → B81 → B83 → B86 → B89 → B127 → B146 → B160 → B167 → B208 → B210 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P01,B0 → B16 → B25 → B58 → B60 → B63 → B64 → B142 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P02,B0 → B16 → B25 → B60 → B61 → B63 → B64 → B142 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P03,B0 → B16 → B25 → B58 → B60 → B61 → B63 → B64 → B142 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P04,B0 → B16 → B25 → B58 → B60 → B63 → B64 → B142 → B193 → B203 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P05,B0 → B16 → B25 → B58 → B60 → B63 → B64 → B142 → B193 → B212 → B217 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P06,B0 → B16 → B25 → B58 → B60 → B63 → B64 → B142 → B193 → B212 → B226 → B230 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P07,B0 → B16 → B25 → B58 → B60 → B63 → B67 → B74 → B142 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P08,B0 → B16 → B25 → B58 → B60 → B63 → B64 → B142 → B145 → B162 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P09,B0 → B16 → B25 → B58 → B60 → B63 → B64 → B142 → B193 → B212 → B226 → B233 → B234 → B305 → B309 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P10,B0 → B16 → B25 → B58 → B60 → B63 → B67 → B77 → B81 → B142 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P11,B0 → B16 → B25 → B58 → B60 → B63 → B64 → B142 → B145 → B165 → B168 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P12,B0 → B16 → B25 → B58 → B60 → B63 → B67 → B77 → B84 → B105 → B139 → B142 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P13,B0 → B16 → B25 → B58 → B60 → B63 → B64 → B142 → B145 → B165 → B171 → B185 → B190 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P14,B0 → B16 → B25 → B58 → B60 → B63 → B64 → B142 → B145 → B165 → B171 → B188 → B190 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P15,B0 → B16 → B25 → B58 → B60 → B63 → B67 → B77 → B84 → B108 → B131 → B136 → B139 → B142 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P16,B0 → B16 → B25 → B58 → B60 → B63 → B67 → B77 → B84 → B108 → B134 → B136 → B139 → B142 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P17,B0 → B16 → B25 → B58 → B60 → B63 → B64 → B142 → B193 → B212 → B226 → B233 → B234 → B305 → B242 → B269 → B274 → B293 → B303 → B305 → B309 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P18,B0 → B16 → B25 → B58 → B60 → B63 → B64 → B142 → B193 → B212 → B226 → B233 → B234 → B305 → B242 → B269 → B274 → B301 → B303 → B305 → B309 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P19,B0 → B16 → B25 → B58 → B60 → B63 → B64 → B142 → B193 → B212 → B226 → B233 → B234 → B305 → B242 → B272 → B274 → B293 → B303 → B305 → B309 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P20,B0 → B16 → B142 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Admin/users.php,{main},P21,B0 → B193 → B212 → B226 → B233 → B312 → B314 → KELUAR,—,Belum teramati
+Config/authentic.php,require_admin,P01,B0 → B1 → KELUAR,BB-37,Terekam
+Config/authentic.php,require_admin,P02,B0 → B2 → B3 → KELUAR,BB-37,Terekam
+Config/authentic.php,require_admin,P03,B0 → B2 → B4 → KELUAR,BB-37,Terekam
+Config/authentic.php,require_login,P01,B0 → B1 → KELUAR,BB-37,Terekam
+Config/authentic.php,require_login,P02,B0 → B2 → KELUAR,BB-37,Terekam
+Config/authentic.php,{main},P01,B0 → KELUAR,"BB-02, BB-03, BB-04, BB-05, BB-07, BB-11, BB-12, BB-13, BB-14, BB-15, BB-16, BB-17, BB-18, BB-19, BB-20, BB-21, BB-22, BB-23, BB-24, BB-26, BB-27, BB-28, BB-29, BB-30, BB-31, BB-32, BB-33, BB-34, BB-35, BB-36, BB-37, WB-03, WB-04, WB-05, WB-06",Terekam
+Config/database.php,{main},P01,B0 → B23 → KELUAR,"BB-02, BB-03, BB-04, BB-05, BB-06, BB-07, BB-08, BB-09, BB-10, BB-11, BB-12, BB-13, BB-14, BB-15, BB-16, BB-17, BB-18, BB-19, BB-20, BB-21, BB-22, BB-23, BB-24, BB-26, BB-27, BB-28, BB-29, BB-30, BB-31, BB-32, BB-33, BB-34, BB-35, BB-36, BB-37, WB-01, WB-02, WB-03, WB-04, WB-05, WB-06",Terekam
+Config/database.php,{main},P02,B0 → B19 → KELUAR,—,Belum teramati
+User/cari.php,{main},P01,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B108 → KELUAR,—,Belum teramati
+User/cari.php,{main},P02,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B131 → B139 → B158 → B161 → B167 → B170 → B178 → B216 → B223 → B226 → B229 → B341 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P03,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B131 → B139 → B158 → B161 → B169 → B170 → B178 → B216 → B223 → B226 → B229 → B341 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P04,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B123 → B131 → B139 → B158 → B161 → B167 → B170 → B178 → B216 → B223 → B226 → B229 → B341 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P05,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B123 → B131 → B139 → B160 → B161 → B167 → B170 → B178 → B216 → B223 → B226 → B229 → B341 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P06,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B131 → B139 → B158 → B161 → B167 → B170 → B175 → B178 → B216 → B223 → B226 → B229 → B341 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P07,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B131 → B139 → B158 → B161 → B167 → B170 → B178 → B216 → B221 → B223 → B226 → B229 → B341 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P08,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B131 → B139 → B158 → B161 → B167 → B170 → B178 → B216 → B223 → B224 → B226 → B229 → B341 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P09,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B131 → B139 → B158 → B161 → B167 → B170 → B178 → B216 → B223 → B226 → B227 → B229 → B341 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P10,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B131 → B139 → B158 → B161 → B167 → B170 → B178 → B216 → B223 → B226 → B229 → B240 → B334 → B338 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P11,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B123 → B124 → B123 → B131 → B139 → B158 → B161 → B167 → B170 → B178 → B216 → B223 → B226 → B229 → B341 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P12,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B131 → B139 → B158 → B161 → B167 → B170 → B178 → B179 → B210 → B214 → B216 → B223 → B226 → B229 → B341 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P13,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B131 → B139 → B158 → B161 → B167 → B170 → B178 → B179 → B210 → B183 → B196 → B199 → B210 → B214 → B216 → B223 → B226 → B229 → B341 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P14,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B131 → B139 → B158 → B161 → B167 → B170 → B178 → B179 → B210 → B183 → B198 → B199 → B210 → B214 → B216 → B223 → B226 → B229 → B341 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P15,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B131 → B139 → B158 → B161 → B167 → B170 → B178 → B216 → B223 → B226 → B229 → B240 → B334 → B244 → B250 → B271 → B277 → B282 → B334 → B338 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P16,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B131 → B139 → B158 → B161 → B167 → B170 → B178 → B216 → B223 → B226 → B229 → B240 → B334 → B244 → B250 → B271 → B280 → B282 → B334 → B338 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P17,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B78 → B80 → B81 → B88 → B91 → B98 → B112 → B116 → B131 → B139 → B158 → B161 → B167 → B170 → B178 → B216 → B223 → B226 → B229 → B240 → B334 → B244 → B269 → B271 → B277 → B282 → B334 → B338 → B343 → KELUAR,—,Belum teramati
+User/cari.php,{main},P18,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B75 → B80 → B88 → B98 → B108 → KELUAR,—,Belum teramati
+User/cari.php,{main},P19,B0 → B18 → B19 → B24 → B32 → B37 → B43 → B75 → B80 → B88 → B98 → B108 → KELUAR,—,Belum teramati
+User/cari.php,{main},P20,B0 → B11 → B19 → B31 → B32 → B37 → B43 → B75 → B80 → B88 → B98 → B108 → KELUAR,—,Belum teramati
+User/cari.php,{main},P21,B0 → B11 → B19 → B24 → B32 → B42 → B43 → B75 → B80 → B88 → B98 → B108 → KELUAR,—,Belum teramati
+User/cari.php,{main},P22,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B58 → B75 → B80 → B88 → B98 → B108 → KELUAR,—,Belum teramati
+User/cari.php,{main},P23,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B75 → B78 → B80 → B88 → B98 → B108 → KELUAR,—,Belum teramati
+User/cari.php,{main},P24,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B75 → B80 → B81 → B88 → B98 → B108 → KELUAR,—,Belum teramati
+User/cari.php,{main},P25,B0 → B11 → B19 → B24 → B32 → B37 → B43 → B75 → B80 → B88 → B98 → B112 → B139 → B158 → B161 → B167 → B170 → B178 → B216 → B223 → B226 → B229 → B341 → B343 → KELUAR,—,Belum teramati
+User/claims.php,{main},P01,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P02,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B353 → B361 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P03,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B353 → B366 → B388 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P04,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B353 → B366 → B391 → B399 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P05,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B467 → B481 → B734 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P06,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B458 → B467 → B481 → B734 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P07,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B467 → B472 → B481 → B734 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P08,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B467 → B481 → B487 → B727 → B731 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P09,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B353 → B366 → B391 → B404 → B413 → B417 → B425 → B429 → B436 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P10,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B467 → B481 → B487 → B727 → B495 → B506 → B519 → B535 → B538 → B588 → B601 → B638 → B650 → B662 → B683 → B689 → B719 → B727 → B731 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P11,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B467 → B481 → B487 → B727 → B495 → B506 → B519 → B535 → B538 → B599 → B601 → B638 → B650 → B662 → B683 → B689 → B719 → B727 → B731 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P12,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B467 → B481 → B487 → B727 → B495 → B506 → B519 → B537 → B538 → B588 → B601 → B638 → B650 → B662 → B683 → B689 → B719 → B727 → B731 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P13,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B467 → B481 → B487 → B727 → B495 → B517 → B519 → B535 → B538 → B588 → B601 → B638 → B650 → B662 → B683 → B689 → B719 → B727 → B731 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P14,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B467 → B481 → B487 → B727 → B495 → B506 → B519 → B535 → B538 → B588 → B601 → B638 → B650 → B662 → B683 → B704 → B708 → B719 → B727 → B731 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P15,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B467 → B481 → B487 → B727 → B495 → B506 → B519 → B535 → B538 → B588 → B601 → B638 → B650 → B662 → B683 → B704 → B711 → B719 → B727 → B731 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P16,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B467 → B481 → B487 → B727 → B495 → B506 → B519 → B535 → B538 → B588 → B601 → B638 → B650 → B665 → B668 → B683 → B689 → B719 → B727 → B731 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P17,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B467 → B481 → B487 → B727 → B495 → B506 → B519 → B535 → B538 → B588 → B601 → B638 → B650 → B665 → B671 → B683 → B689 → B719 → B727 → B731 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P18,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B467 → B481 → B487 → B727 → B495 → B506 → B519 → B535 → B538 → B588 → B601 → B641 → B645 → B650 → B662 → B683 → B689 → B719 → B727 → B731 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P19,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B220 → B223 → B258 → B261 → B264 → B344 → B347 → B350 → B439 → B453 → B467 → B481 → B487 → B727 → B495 → B506 → B519 → B535 → B538 → B588 → B601 → B641 → B648 → B650 → B662 → B683 → B689 → B719 → B727 → B731 → B736 → KELUAR,—,Belum teramati
+User/claims.php,{main},P20,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B258 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P21,B0 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P22,B0 → B16 → B24 → B25 → B30 → B36 → B217 → B258 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P23,B0 → B16 → B20 → B25 → B35 → B36 → B217 → B258 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P24,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B46 → B59 → B83 → B92 → B104 → KELUAR,—,Belum teramati
+User/claims.php,{main},P25,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B43 → B217 → B258 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P26,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B46 → B54 → B217 → B258 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P27,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B46 → B59 → B77 → B217 → B258 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P28,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B46 → B59 → B83 → B89 → B217 → B258 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P29,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B46 → B59 → B83 → B92 → B111 → B121 → KELUAR,—,Belum teramati
+User/claims.php,{main},P30,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B46 → B59 → B83 → B92 → B111 → B128 → B139 → KELUAR,—,Belum teramati
+User/claims.php,{main},P31,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B46 → B59 → B83 → B92 → B111 → B128 → B146 → B156 → KELUAR,—,Belum teramati
+User/claims.php,{main},P32,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B46 → B59 → B83 → B92 → B111 → B128 → B146 → B163 → B174 → KELUAR,—,Belum teramati
+User/claims.php,{main},P33,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B46 → B59 → B83 → B92 → B111 → B128 → B146 → B163 → B181 → B192 → KELUAR,—,Belum teramati
+User/claims.php,{main},P34,B0 → B16 → B20 → B25 → B30 → B36 → B40 → B46 → B59 → B83 → B92 → B111 → B128 → B146 → B163 → B181 → B199 → B217 → B258 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P35,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B220 → B223 → B258 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P36,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B220 → B226 → B234 → B258 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P37,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B220 → B226 → B239 → B248 → B255 → B258 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P38,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B220 → B226 → B239 → B251 → B255 → B258 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P39,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B258 → B261 → B264 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P40,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B258 → B261 → B267 → B275 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P41,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B258 → B261 → B267 → B280 → B297 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P42,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B258 → B261 → B267 → B280 → B303 → B309 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P43,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B258 → B261 → B267 → B280 → B303 → B312 → B320 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P44,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B258 → B261 → B267 → B280 → B303 → B312 → B325 → B334 → B341 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P45,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B258 → B261 → B267 → B280 → B303 → B312 → B325 → B337 → B341 → B344 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P46,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B258 → B344 → B347 → B353 → B366 → B391 → B404 → B432 → B436 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P47,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B258 → B344 → B347 → B353 → B366 → B391 → B404 → B413 → B429 → B436 → B439 → B449 → KELUAR,—,Belum teramati
+User/claims.php,{main},P48,B0 → B16 → B20 → B25 → B30 → B36 → B217 → B258 → B344 → B347 → B353 → B366 → B391 → B404 → B413 → B417 → B429 → B436 → B439 → B449 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P01,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P02,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B333 → B343 → B365 → B388 → B281 → B397 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P03,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P04,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B368 → B372 → B388 → B281 → B397 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P05,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B317 → B318 → B333 → B343 → B365 → B388 → B281 → B397 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P06,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P07,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B368 → B375 → B379 → B388 → B281 → B397 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P08,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B368 → B375 → B382 → B388 → B281 → B397 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P09,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B368 → B375 → B382 → B386 → B388 → B281 → B397 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P10,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B414 → B420 → B441 → B447 → B450 → B465 → B481 → B487 → B510 → B532 → B540 → B552 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P11,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B414 → B420 → B441 → B447 → B450 → B465 → B481 → B487 → B510 → B543 → B547 → B552 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P12,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B414 → B420 → B441 → B447 → B450 → B465 → B481 → B487 → B510 → B543 → B550 → B552 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P13,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B414 → B420 → B441 → B449 → B450 → B465 → B481 → B487 → B510 → B532 → B540 → B552 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P14,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B414 → B439 → B441 → B447 → B450 → B465 → B481 → B487 → B510 → B532 → B540 → B552 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P15,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B414 → B420 → B441 → B447 → B450 → B465 → B481 → B487 → B510 → B532 → B538 → B540 → B552 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P16,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B414 → B420 → B441 → B447 → B450 → B465 → B481 → B490 → B494 → B510 → B532 → B540 → B552 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P17,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B414 → B420 → B441 → B447 → B450 → B468 → B472 → B481 → B487 → B510 → B532 → B540 → B552 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P18,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B414 → B420 → B441 → B447 → B450 → B468 → B475 → B481 → B487 → B510 → B532 → B540 → B552 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P19,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B414 → B420 → B441 → B447 → B450 → B465 → B481 → B490 → B497 → B501 → B510 → B532 → B540 → B552 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P20,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B414 → B420 → B441 → B447 → B450 → B465 → B481 → B490 → B497 → B504 → B510 → B532 → B540 → B552 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P21,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B414 → B420 → B441 → B447 → B450 → B468 → B475 → B479 → B481 → B487 → B510 → B532 → B540 → B552 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P22,B0 → B37 → B60 → B93 → B114 → B135 → B167 → B170 → B173 → B182 → B218 → B221 → B224 → B277 → B281 → B282 → B288 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B409 → B413 → B414 → B420 → B441 → B447 → B450 → B465 → B481 → B490 → B497 → B504 → B508 → B510 → B532 → B540 → B552 → B413 → B561 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P23,B0 → B37 → B60 → B114 → B173 → B224 → B401 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P24,B0 → B60 → B114 → B173 → B224 → B401 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P25,B0 → B60 → B93 → B114 → B173 → B224 → B401 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P26,B0 → B60 → B114 → B135 → B167 → B170 → B173 → B224 → B401 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P27,B0 → B60 → B114 → B135 → B167 → B156 → B167 → B170 → B173 → B224 → B401 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P28,B0 → B60 → B114 → B173 → B182 → B218 → B221 → B224 → B401 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P29,B0 → B60 → B114 → B173 → B182 → B218 → B205 → B218 → B221 → B224 → B401 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P30,B0 → B60 → B114 → B173 → B224 → B277 → B397 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P31,B0 → B60 → B114 → B173 → B224 → B277 → B281 → B397 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/dashboard.php,{main},P32,B0 → B60 → B114 → B173 → B224 → B277 → B281 → B282 → B307 → B309 → B315 → B318 → B343 → B365 → B388 → B281 → B397 → B403 → B565 → B567 → KELUAR,—,Belum teramati
+User/detail.php,{main},P01,B0 → B16 → B17 → B21 → KELUAR,WB-05,Terekam
+User/detail.php,{main},P02,B0 → B11 → B17 → B23 → B47 → KELUAR,WB-05,Terekam
+User/detail.php,{main},P03,B0 → B11 → B17 → B23 → B49 → B63 → B81 → B174 → B186 → KELUAR,BB-16,Terekam
+User/detail.php,{main},P04,B0 → B11 → B17 → B23 → B49 → B81 → B171 → B174 → B186 → KELUAR,WB-05,Terekam
+User/detail.php,{main},P05,B0 → B11 → B17 → B23 → B49 → B81 → B171 → B174 → B179 → B186 → KELUAR,BB-24,Terekam
+User/detail.php,{main},P06,B0 → B11 → B17 → B23 → B49 → B63 → B81 → B171 → B174 → B179 → B186 → KELUAR,BB-22,Terekam
+User/detail.php,{main},P07,B0 → B11 → B17 → B21 → KELUAR,—,Belum teramati
+User/laporan.php,{main},P01,B0 → B37 → B46 → B142 → B50 → B75 → B77 → B142 → B146 → B148 → KELUAR,"BB-12, BB-13, BB-23",Terekam
+User/laporan.php,{main},P02,B0 → B37 → B43 → B148 → KELUAR,—,Belum teramati
+User/laporan.php,{main},P03,B0 → B35 → B37 → B43 → B148 → KELUAR,—,Belum teramati
+User/laporan.php,{main},P04,B0 → B37 → B46 → B142 → B146 → B148 → KELUAR,—,Belum teramati
+User/laporan.php,{main},P05,B0 → B37 → B46 → B142 → B50 → B56 → B77 → B142 → B146 → B148 → KELUAR,—,Belum teramati
+User/profil.php,{main},P01,B0 → B25 → KELUAR,—,Belum teramati
+User/profil.php,{main},P02,B0 → B29 → B52 → KELUAR,—,Belum teramati
+User/profil.php,{main},P03,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P04,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B396 → B410 → B424 → B440 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P05,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B396 → B401 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P06,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B396 → B410 → B415 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P07,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B92 → B98 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P08,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B92 → B101 → B107 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P09,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B92 → B101 → B110 → B125 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P10,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B92 → B101 → B110 → B128 → B141 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P11,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B280 → B284 → B289 → B294 → B299 → B304 → B309 → B313 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P12,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B280 → B284 → B289 → B294 → B299 → B308 → B309 → B313 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P13,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B280 → B284 → B289 → B298 → B299 → B304 → B309 → B313 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P14,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B280 → B288 → B289 → B294 → B299 → B304 → B309 → B313 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P15,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B280 → B284 → B289 → B294 → B299 → B304 → B309 → B316 → B319 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P16,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B280 → B284 → B289 → B294 → B299 → B304 → B309 → B316 → B322 → B326 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P17,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B280 → B284 → B289 → B294 → B299 → B304 → B309 → B316 → B322 → B329 → B332 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P18,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B280 → B284 → B289 → B294 → B299 → B304 → B309 → B316 → B322 → B329 → B335 → B338 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P19,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B280 → B284 → B289 → B294 → B299 → B304 → B309 → B316 → B322 → B329 → B335 → B341 → B344 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P20,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B92 → B101 → B110 → B128 → B144 → B152 → B158 → B161 → B172 → B195 → B203 → B212 → B216 → B274 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P21,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B280 → B284 → B289 → B294 → B299 → B304 → B309 → B316 → B322 → B329 → B335 → B341 → B347 → B354 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P22,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B280 → B284 → B289 → B294 → B299 → B304 → B309 → B316 → B322 → B329 → B335 → B341 → B347 → B357 → B371 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P23,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B280 → B284 → B289 → B294 → B299 → B304 → B309 → B316 → B322 → B329 → B335 → B341 → B347 → B357 → B376 → B386 → B393 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P24,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B89 → B277 → B280 → B284 → B289 → B294 → B299 → B304 → B309 → B316 → B322 → B329 → B335 → B341 → B347 → B357 → B376 → B389 → B393 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P25,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B83 → B88 → B92 → B101 → B110 → B128 → B144 → B152 → B158 → B161 → B172 → B195 → B203 → B216 → B274 → B277 → B280 → B284 → B289 → B294 → B299 → B304 → B309 → B313 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P26,B0 → B29 → B57 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P27,B0 → B29 → B57 → B65 → B69 → B74 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P28,B0 → B29 → B57 → B65 → B73 → B74 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P29,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B88 → B89 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P30,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B88 → B92 → B101 → B110 → B128 → B144 → B158 → B161 → B172 → B275 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P31,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B88 → B92 → B101 → B110 → B128 → B144 → B152 → B158 → B161 → B172 → B275 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P32,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B88 → B92 → B101 → B110 → B128 → B144 → B158 → B164 → B167 → B172 → B275 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P33,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B88 → B92 → B101 → B110 → B128 → B144 → B158 → B164 → B170 → B172 → B275 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P34,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B88 → B92 → B101 → B110 → B128 → B144 → B158 → B161 → B172 → B195 → B217 → B258 → B271 → B274 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P35,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B88 → B92 → B101 → B110 → B128 → B144 → B158 → B161 → B172 → B195 → B217 → B227 → B248 → B271 → B274 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P36,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B88 → B92 → B101 → B110 → B128 → B144 → B158 → B161 → B172 → B195 → B217 → B227 → B231 → B243 → B248 → B271 → B274 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P37,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B88 → B92 → B101 → B110 → B128 → B144 → B158 → B161 → B172 → B195 → B217 → B227 → B231 → B239 → B243 → B248 → B271 → B274 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P38,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B88 → B92 → B101 → B110 → B128 → B144 → B158 → B161 → B172 → B195 → B217 → B227 → B231 → B243 → B244 → B248 → B271 → B274 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/profil.php,{main},P39,B0 → B29 → B57 → B65 → B69 → B74 → B78 → B88 → B92 → B101 → B110 → B128 → B144 → B158 → B161 → B172 → B195 → B217 → B258 → B267 → B271 → B274 → B277 → B396 → B410 → B424 → B430 → B457 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P01,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B123 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P02,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B123 → B377 → B391 → B396 → B399 → B407 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P03,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B123 → B377 → B391 → B398 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P04,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B123 → B377 → B382 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P05,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B123 → B377 → B391 → B396 → B399 → B405 → B408 → B420 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P06,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B129 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P07,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B135 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P08,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B123 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B424 → B456 → B460 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P09,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B141 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P10,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B147 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P11,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B153 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P12,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B123 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B424 → B456 → B428 → B442 → B445 → B456 → B460 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P13,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B123 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B424 → B456 → B428 → B444 → B445 → B456 → B460 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P14,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B212 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P15,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B215 → B221 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P16,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B215 → B224 → B239 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P17,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B215 → B224 → B242 → B255 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P18,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B212 → B312 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P19,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B215 → B224 → B242 → B258 → B272 → B275 → B286 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P20,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B212 → B312 → B315 → B323 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P21,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B215 → B224 → B242 → B258 → B266 → B272 → B275 → B286 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P22,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B215 → B224 → B242 → B258 → B272 → B275 → B286 → B308 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P23,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B212 → B312 → B315 → B328 → B354 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P24,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B215 → B224 → B242 → B258 → B266 → B272 → B278 → B281 → B286 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P25,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B215 → B224 → B242 → B258 → B266 → B272 → B278 → B284 → B286 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P26,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B212 → B312 → B315 → B328 → B354 → B365 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P27,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B120 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B200 → B205 → B206 → B212 → B312 → B315 → B328 → B354 → B365 → B373 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P28,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B122 → B123 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P29,B0 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P30,B0 → B41 → B52 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B122 → B123 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P31,B0 → B41 → B45 → B53 → B65 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B122 → B123 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P32,B0 → B41 → B45 → B53 → B58 → B66 → B76 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B122 → B123 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P33,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B89 → B90 → B95 → B103 → B108 → B116 → B122 → B123 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P34,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B102 → B103 → B108 → B116 → B122 → B123 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P35,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B115 → B116 → B122 → B123 → B377 → B391 → B396 → B399 → B405 → B408 → B423 → B462 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P36,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B199 → B205 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P37,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B169 → B188 → B191 → B199 → B205 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P38,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B169 → B186 → B188 → B191 → B199 → B205 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P39,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B196 → B199 → B205 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+User/tambah-laporan.php,{main},P40,B0 → B41 → B45 → B53 → B58 → B66 → B71 → B77 → B82 → B90 → B95 → B103 → B108 → B116 → B122 → B126 → B132 → B138 → B144 → B150 → B156 → B164 → B191 → B199 → B200 → B205 → B312 → B315 → B328 → B344 → KELUAR,—,Belum teramati
+index.php,{main},P01,B0 → KELUAR,"BB-01, BB-02, BB-37",Terekam
+login.php,{main},P01,B0 → B7 → B10 → B18 → B24 → KELUAR,WB-06,Terekam
+login.php,{main},P02,B0 → B7 → B10 → B18 → B31 → KELUAR,WB-06,Terekam
+login.php,{main},P03,B0 → B7 → B10 → B37 → B43 → B156 → B170 → B184 → KELUAR,"BB-02, BB-03, BB-04, BB-05, BB-06, BB-07, BB-32, BB-37, WB-01, WB-03",Terekam
+login.php,{main},P04,B0 → B7 → B10 → B37 → B41 → B43 → B156 → B170 → B175 → B184 → KELUAR,"BB-07, BB-10, WB-02",Terekam
+login.php,{main},P05,B0 → B7 → B10 → B37 → B43 → B48 → B68 → B69 → B156 → B161 → B170 → B184 → KELUAR,WB-01,Terekam
+login.php,{main},P06,B0 → B7 → B10 → B37 → B43 → B48 → B66 → B68 → B72 → B82 → B103 → B114 → B134 → KELUAR,BB-04,Terekam
+login.php,{main},P07,B0 → B7 → B10 → B37 → B43 → B48 → B66 → B68 → B72 → B82 → B103 → B114 → B141 → KELUAR,"BB-03, BB-07, WB-03",Terekam
+login.php,{main},P08,B0 → B7 → B10 → B37 → B43 → B48 → B66 → B68 → B72 → B79 → B156 → B161 → B170 → B184 → KELUAR,WB-01,Terekam
+login.php,{main},P09,B0 → B7 → B10 → B37 → B43 → B48 → B66 → B68 → B72 → B82 → B151 → B153 → B156 → B161 → B170 → B184 → KELUAR,WB-01,Terekam
+login.php,{main},P10,B0 → B7 → B10 → B37 → B43 → B48 → B66 → B68 → B72 → B82 → B103 → B148 → B153 → B156 → B161 → B170 → B184 → KELUAR,BB-05,Terekam
+login.php,{main},P11,B0 → B10 → B18 → B24 → KELUAR,—,Belum teramati
+login.php,{main},P12,B0 → B10 → B37 → B41 → B43 → B156 → B170 → B184 → KELUAR,—,Belum teramati
+login.php,{main},P13,B0 → B10 → B37 → B43 → B156 → B161 → B170 → B184 → KELUAR,—,Belum teramati
+login.php,{main},P14,B0 → B10 → B37 → B43 → B48 → B66 → B68 → B69 → B156 → B170 → B184 → KELUAR,—,Belum teramati
+logout.php,{main},P01,B0 → KELUAR,BB-37,Terekam
+register.php,{main},P01,B0 → B94 → B107 → KELUAR,"BB-07, BB-08, BB-09, BB-10, WB-02",Terekam
+register.php,{main},P02,B0 → B12 → B33 → B35 → B36 → B39 → B43 → B67 → KELUAR,"BB-07, BB-10, WB-02",Terekam
+register.php,{main},P03,B0 → B12 → B33 → B35 → B36 → B39 → B43 → B64 → B94 → B98 → B107 → KELUAR,BB-08,Terekam
+register.php,{main},P04,B0 → B94 → B98 → B107 → KELUAR,—,Belum teramati
+register.php,{main},P05,B0 → B12 → B35 → B39 → B43 → B67 → KELUAR,—,Belum teramati
+register.php,{main},P06,B0 → B12 → B33 → B35 → B39 → B43 → B67 → KELUAR,—,Belum teramati
+register.php,{main},P07,B0 → B12 → B35 → B39 → B40 → B94 → B107 → KELUAR,—,Belum teramati
