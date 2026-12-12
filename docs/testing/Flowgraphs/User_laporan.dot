@@ -1,0 +1,107 @@
+strict digraph "" {
+	graph [bgcolor=white,
+		fontname="DejaVu Sans",
+		fontsize=19,
+		label="User/laporan.php · {main}",
+		labelloc=t,
+		pad=.18,
+		rankdir=TB
+	];
+	node [color="#637c95",
+		fillcolor="#eaf2fa",
+		fontcolor="#172c42",
+		fontname="DejaVu Sans",
+		fontsize=10,
+		label="\N",
+		shape=box,
+		style="filled,rounded"
+	];
+	edge [arrowsize=.57,
+		color="#71869b",
+		fontname="DejaVu Sans",
+		fontsize=8
+	];
+	0	[fillcolor="#daf0e5",
+		label="MASUK
+B0
+L3–90",
+		shape=diamond];
+	35	[fillcolor="#f4f6f8",
+		label="B35
+L91–97"];
+	0 -> 35	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	37	[fillcolor="#daf0e5",
+		label="B37
+L97–98",
+		shape=diamond];
+	0 -> 37	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	35 -> 37	[color="#8292a1",
+		style=dashed];
+	43	[fillcolor="#f4f6f8",
+		label="B43
+L99–98"];
+	37 -> 43	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	46	[fillcolor="#daf0e5",
+		label="B46
+L118–121"];
+	37 -> 46	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	148	[fillcolor="#daf0e5",
+		label="B148
+L191–195"];
+	43 -> 148	[color="#8292a1",
+		style=dashed];
+	142	[fillcolor="#daf0e5",
+		label="B142
+L121",
+		shape=diamond];
+	46 -> 142	[color="#207853",
+		penwidth=1.5];
+	50	[fillcolor="#daf0e5",
+		label="B50
+L122–125",
+		shape=diamond];
+	56	[fillcolor="#daf0e5",
+		label="B56
+L126–125"];
+	50 -> 56	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	75	[fillcolor="#daf0e5",
+		label="B75
+L133–139"];
+	50 -> 75	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	77	[fillcolor="#daf0e5",
+		label="B77
+L139–121"];
+	56 -> 77	[color="#207853",
+		penwidth=1.5];
+	75 -> 77	[color="#207853",
+		penwidth=1.5];
+	77 -> 142	[color="#207853",
+		penwidth=1.5];
+	142 -> 50	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	146	[fillcolor="#daf0e5",
+		label="B146
+L187–191"];
+	142 -> 146	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	146 -> 148	[color="#207853",
+		penwidth=1.5];
+	2147483645	[fillcolor="#f4f6f8",
+		label=KELUAR];
+	148 -> 2147483645	[color="#207853",
+		penwidth=1.5];
+}
