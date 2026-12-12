@@ -46,7 +46,7 @@ PHP native memakai sesi untuk autentikasi dan mengakses MySQL melalui `mysqli`. 
 Gunakan Git dengan dukungan symlink, PHP CLI 8.3 atau lebih baru dengan ekstensi `mysqli`, `mbstring`, dan `fileinfo`, serta MySQL 8. Gunakan akun MySQL yang dapat membuat schema pengembangan dan memberikan izin pada akun aplikasi.
 
 ```sh
-git clone git@github.com:abisuryoN/lost-found.git
+git clone git@github.com:aliefsatrionugroho2605/lost-found.git
 cd lost-found
 ```
 

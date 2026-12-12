@@ -13,4 +13,4 @@ Simpan laporan baseline di `docs/testing/`. Cantumkan ID temuan ketika mengusulk
 
 ## Akses anggota kelompok
 
-Pemilik repository membuka **Settings → Collaborators → Add people**, menggunakan username GitHub yang diberikan anggota, dan mengirim undangan. Setiap anggota menerima undangan melalui akun masing-masing kemudian mengkloning dengan `git clone git@github.com:abisuryoN/lost-found.git`. Anggota memilih issue yang disepakati, membuat branch dan commit sendiri, lalu membuka atau meninjau PR sesuai pembagian tugas.
+Pemilik repository membuka **Settings → Collaborators → Add people**, menggunakan username GitHub yang diberikan anggota, dan mengirim undangan. Setiap anggota menerima undangan melalui akun masing-masing kemudian mengkloning dengan `git clone git@github.com:aliefsatrionugroho2605/lost-found.git`. Anggota memilih issue yang disepakati, membuat branch dan commit sendiri, lalu membuka atau meninjau PR sesuai pembagian tugas.
