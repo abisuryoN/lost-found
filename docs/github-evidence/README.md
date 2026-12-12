@@ -12,3 +12,10 @@ Screenshot asli diambil dengan Chrome pada sesi tanpa login. Halaman menampilkan
 | Issues | [06 · Issues](06-issues.png) | [Issues](https://github.com/abisuryoN/lost-found/issues) |
 | Pull Requests | [07 · Pull Requests](07-pull-requests.png) | [Pull Requests yang sudah ditutup](https://github.com/abisuryoN/lost-found/pulls?q=is%3Apr+is%3Aclosed) |
 | Dokumentasi pengujian | [09 · Dokumentasi pengujian](09-dokumentasi-pengujian.png) | [Dokumentasi pengujian](https://github.com/abisuryoN/lost-found/tree/main/docs/testing) |
+
+## Laporan tugas RPL
+
+- [Laporan GitHub dan Version Control](LAPORAN-RPL.md)
+- [PDF siap digunakan dengan sembilan lampiran](Laporan-GitHub-Version-Control-RPL.pdf)
+- [Screenshot GitHub setelah pembaruan riwayat](setelah-rewrite/)
+- [Project Board public](https://github.com/users/abisuryoN/projects/3/views/1)
