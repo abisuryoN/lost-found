@@ -1,0 +1,56 @@
+# Konfigurasi lokal dan kredensial
+.env
+.env.*
+!.env.example
+/Config/database.local.php
+/Config/*.local.php
+/demo.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+.ssh/
+
+# Dump database lokal
+*.sql
+*.sql.gz
+!/database/schema.sql
+!/database/categories.sql
+
+# Upload dan data sementara aplikasi
+/uploads/*
+!/uploads/items/
+!/uploads/profiles/
+!/uploads/claims/
+/uploads/*/*
+!/uploads/items/.gitkeep
+!/uploads/profiles/.gitkeep
+!/uploads/claims/.gitkeep
+/Upload/*
+!/Upload/.htaccess
+!/Upload/item/
+!/Upload/profiles/
+!/Upload/claims/
+/Upload/*/*
+!/Upload/item/.htaccess
+!/Upload/profiles/.htaccess
+!/Upload/claims/.htaccess
+sess_*
+/sessions/
+/logs/
+/tmp/
+*.log
+
+# Dependensi dan alat lokal
+/vendor/
+/node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*

@@ -1,0 +1,41 @@
+name: Laporan bug
+description: Catat perilaku yang berbeda dari skenario atau hasil yang diharapkan.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: input
+    id: module
+    attributes:
+      label: Modul dan ID kasus
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Prioritas
+      options: [Tinggi, Sedang, Rendah]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Langkah reproduksi di lingkungan uji
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Hasil yang diharapkan
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Hasil aktual
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Bukti
+      description: Sertakan tangkapan layar atau tautan bukti yang bebas kredensial dan data pribadi.
