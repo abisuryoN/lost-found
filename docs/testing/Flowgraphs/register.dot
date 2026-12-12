@@ -1,0 +1,122 @@
+strict digraph "" {
+	graph [bgcolor=white,
+		fontname="DejaVu Sans",
+		fontsize=19,
+		label="register.php · {main}",
+		labelloc=t,
+		pad=.18,
+		rankdir=TB
+	];
+	node [color="#637c95",
+		fillcolor="#eaf2fa",
+		fontcolor="#172c42",
+		fontname="DejaVu Sans",
+		fontsize=10,
+		label="\N",
+		shape=box,
+		style="filled,rounded"
+	];
+	edge [arrowsize=.57,
+		color="#71869b",
+		fontname="DejaVu Sans",
+		fontsize=8
+	];
+	0	[fillcolor="#daf0e5",
+		label="MASUK
+B0
+L3–10",
+		shape=diamond];
+	12	[fillcolor="#daf0e5",
+		label="B12
+L13–23",
+		shape=diamond];
+	0 -> 12	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	94	[fillcolor="#daf0e5",
+		label="B94
+L104–149",
+		shape=diamond];
+	0 -> 94	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	33	[fillcolor="#daf0e5",
+		label="B33
+L24"];
+	12 -> 33	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	35	[fillcolor="#daf0e5",
+		label="B35
+L24",
+		shape=diamond];
+	12 -> 35	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	33 -> 35	[color="#207853",
+		penwidth=1.5];
+	36	[fillcolor="#daf0e5",
+		label="B36
+L25"];
+	35 -> 36	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	39	[fillcolor="#daf0e5",
+		label="B39
+L25",
+		shape=diamond];
+	35 -> 39	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	36 -> 39	[color="#207853",
+		penwidth=1.5];
+	40	[fillcolor="#f4f6f8",
+		label="B40
+L28–23"];
+	39 -> 40	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	43	[fillcolor="#daf0e5",
+		label="B43
+L37–55",
+		shape=diamond];
+	39 -> 43	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	40 -> 94	[color="#8292a1",
+		style=dashed];
+	64	[fillcolor="#daf0e5",
+		label="B64
+L57–55"];
+	43 -> 64	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	67	[fillcolor="#daf0e5",
+		label="B67
+L66–95"];
+	43 -> 67	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	64 -> 94	[color="#207853",
+		penwidth=1.5];
+	2147483645	[fillcolor="#f4f6f8",
+		label=KELUAR];
+	67 -> 2147483645	[color="#207853",
+		penwidth=1.5];
+	98	[fillcolor="#daf0e5",
+		label="B98
+L150–158"];
+	94 -> 98	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	107	[fillcolor="#daf0e5",
+		label="B107
+L158–226"];
+	94 -> 107	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	98 -> 107	[color="#207853",
+		penwidth=1.5];
+	107 -> 2147483645	[color="#207853",
+		penwidth=1.5];
+}

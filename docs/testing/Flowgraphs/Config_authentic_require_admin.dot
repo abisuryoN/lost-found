@@ -1,0 +1,62 @@
+strict digraph "" {
+	graph [bgcolor=white,
+		fontname="DejaVu Sans",
+		fontsize=19,
+		label="Config/authentic.php · require_admin",
+		labelloc=t,
+		pad=.18,
+		rankdir=TB
+	];
+	node [color="#637c95",
+		fillcolor="#eaf2fa",
+		fontcolor="#172c42",
+		fontname="DejaVu Sans",
+		fontsize=10,
+		label="\N",
+		shape=box,
+		style="filled,rounded"
+	];
+	edge [arrowsize=.57,
+		color="#71869b",
+		fontname="DejaVu Sans",
+		fontsize=8
+	];
+	0	[fillcolor="#daf0e5",
+		label="MASUK
+B0
+L28–31",
+		shape=diamond];
+	1	[fillcolor="#daf0e5",
+		label="B1
+L31"];
+	0 -> 1	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	2	[fillcolor="#daf0e5",
+		label="B2
+L33",
+		shape=diamond];
+	0 -> 2	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	2147483645	[fillcolor="#f4f6f8",
+		label=KELUAR];
+	1 -> 2147483645	[color="#207853",
+		penwidth=1.5];
+	3	[fillcolor="#daf0e5",
+		label="B3
+L34–37"];
+	2 -> 3	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	4	[fillcolor="#daf0e5",
+		label="B4
+L41"];
+	2 -> 4	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	3 -> 2147483645	[color="#207853",
+		penwidth=1.5];
+	4 -> 2147483645	[color="#207853",
+		penwidth=1.5];
+}

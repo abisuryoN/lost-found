@@ -1,0 +1,657 @@
+strict digraph "" {
+	graph [bgcolor=white,
+		fontname="DejaVu Sans",
+		fontsize=19,
+		label="User/tambah-laporan.php · {main}",
+		labelloc=t,
+		pad=.18,
+		rankdir=TB
+	];
+	node [color="#637c95",
+		fillcolor="#eaf2fa",
+		fontcolor="#172c42",
+		fontname="DejaVu Sans",
+		fontsize=10,
+		label="\N",
+		shape=box,
+		style="filled,rounded"
+	];
+	edge [arrowsize=.57,
+		color="#71869b",
+		fontname="DejaVu Sans",
+		fontsize=8
+	];
+	0	[fillcolor="#daf0e5",
+		label="MASUK
+B0
+L3–26",
+		shape=diamond];
+	41	[fillcolor="#daf0e5",
+		label="B41
+L28",
+		shape=diamond];
+	0 -> 41	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	377	[fillcolor="#daf0e5",
+		label="B377
+L213–257",
+		shape=diamond];
+	0 -> 377	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	45	[fillcolor="#daf0e5",
+		label="B45
+L29"];
+	41 -> 45	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	52	[fillcolor="#f4f6f8",
+		label="B52
+L30–28"];
+	41 -> 52	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	53	[fillcolor="#daf0e5",
+		label="B53
+L28–32",
+		shape=diamond];
+	45 -> 53	[color="#207853",
+		penwidth=1.5];
+	52 -> 53	[color="#8292a1",
+		style=dashed];
+	58	[fillcolor="#daf0e5",
+		label="B58
+L33"];
+	53 -> 58	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	65	[fillcolor="#f4f6f8",
+		label="B65
+L34–32"];
+	53 -> 65	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	66	[fillcolor="#daf0e5",
+		label="B66
+L32–36",
+		shape=diamond];
+	58 -> 66	[color="#207853",
+		penwidth=1.5];
+	65 -> 66	[color="#8292a1",
+		style=dashed];
+	71	[fillcolor="#daf0e5",
+		label="B71
+L37"];
+	66 -> 71	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	76	[fillcolor="#f4f6f8",
+		label="B76
+L38–36"];
+	66 -> 76	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	77	[fillcolor="#daf0e5",
+		label="B77
+L36–40",
+		shape=diamond];
+	71 -> 77	[color="#207853",
+		penwidth=1.5];
+	76 -> 77	[color="#8292a1",
+		style=dashed];
+	82	[fillcolor="#daf0e5",
+		label="B82
+L41"];
+	77 -> 82	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	89	[fillcolor="#f4f6f8",
+		label="B89
+L42–40"];
+	77 -> 89	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	90	[fillcolor="#daf0e5",
+		label="B90
+L40–44",
+		shape=diamond];
+	82 -> 90	[color="#207853",
+		penwidth=1.5];
+	89 -> 90	[color="#8292a1",
+		style=dashed];
+	95	[fillcolor="#daf0e5",
+		label="B95
+L45"];
+	90 -> 95	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	102	[fillcolor="#f4f6f8",
+		label="B102
+L46–44"];
+	90 -> 102	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	103	[fillcolor="#daf0e5",
+		label="B103
+L44–48",
+		shape=diamond];
+	95 -> 103	[color="#207853",
+		penwidth=1.5];
+	102 -> 103	[color="#8292a1",
+		style=dashed];
+	108	[fillcolor="#daf0e5",
+		label="B108
+L49"];
+	103 -> 108	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	115	[fillcolor="#f4f6f8",
+		label="B115
+L50–48"];
+	103 -> 115	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	116	[fillcolor="#daf0e5",
+		label="B116
+L48–52",
+		shape=diamond];
+	108 -> 116	[color="#207853",
+		penwidth=1.5];
+	115 -> 116	[color="#8292a1",
+		style=dashed];
+	120	[fillcolor="#daf0e5",
+		label="B120
+L52"];
+	116 -> 120	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	122	[fillcolor="#daf0e5",
+		label="B122
+L52",
+		shape=diamond];
+	116 -> 122	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	120 -> 122	[color="#207853",
+		penwidth=1.5];
+	123	[fillcolor="#daf0e5",
+		label="B123
+L53–52"];
+	122 -> 123	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	126	[fillcolor="#daf0e5",
+		label="B126
+L54",
+		shape=diamond];
+	122 -> 126	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	123 -> 377	[color="#207853",
+		penwidth=1.5];
+	129	[fillcolor="#daf0e5",
+		label="B129
+L55–54"];
+	126 -> 129	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	132	[fillcolor="#daf0e5",
+		label="B132
+L56",
+		shape=diamond];
+	126 -> 132	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	129 -> 377	[color="#207853",
+		penwidth=1.5];
+	135	[fillcolor="#daf0e5",
+		label="B135
+L57–56"];
+	132 -> 135	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	138	[fillcolor="#daf0e5",
+		label="B138
+L58",
+		shape=diamond];
+	132 -> 138	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	135 -> 377	[color="#207853",
+		penwidth=1.5];
+	141	[fillcolor="#daf0e5",
+		label="B141
+L59–58"];
+	138 -> 141	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	144	[fillcolor="#daf0e5",
+		label="B144
+L60",
+		shape=diamond];
+	138 -> 144	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	141 -> 377	[color="#207853",
+		penwidth=1.5];
+	147	[fillcolor="#daf0e5",
+		label="B147
+L61–60"];
+	144 -> 147	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	150	[fillcolor="#daf0e5",
+		label="B150
+L62",
+		shape=diamond];
+	144 -> 150	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	147 -> 377	[color="#207853",
+		penwidth=1.5];
+	153	[fillcolor="#daf0e5",
+		label="B153
+L63–62"];
+	150 -> 153	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	156	[fillcolor="#daf0e5",
+		label="B156
+L67–74",
+		shape=diamond];
+	150 -> 156	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	153 -> 377	[color="#207853",
+		penwidth=1.5];
+	164	[fillcolor="#f4f6f8",
+		label="B164
+L75–74"];
+	156 -> 164	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	169	[fillcolor="#daf0e5",
+		label="B169
+L78–82",
+		shape=diamond];
+	156 -> 169	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	191	[fillcolor="#daf0e5",
+		label="B191
+L89–92",
+		shape=diamond];
+	164 -> 191	[color="#8292a1",
+		style=dashed];
+	186	[fillcolor="#f4f6f8",
+		label="B186
+L83–86"];
+	169 -> 186	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	188	[fillcolor="#daf0e5",
+		label="B188
+L86–89"];
+	169 -> 188	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	186 -> 188	[color="#8292a1",
+		style=dashed];
+	188 -> 191	[color="#207853",
+		penwidth=1.5];
+	196	[fillcolor="#daf0e5",
+		label="B196
+L92"];
+	191 -> 196	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	199	[fillcolor="#daf0e5",
+		label="B199
+L92",
+		shape=diamond];
+	191 -> 199	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	196 -> 199	[color="#207853",
+		penwidth=1.5];
+	200	[fillcolor="#daf0e5",
+		label="B200
+L92"];
+	199 -> 200	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	205	[fillcolor="#daf0e5",
+		label="B205
+L92",
+		shape=diamond];
+	199 -> 205	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	200 -> 205	[color="#207853",
+		penwidth=1.5];
+	206	[fillcolor="#daf0e5",
+		label="B206
+L94",
+		shape=diamond];
+	205 -> 206	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	312	[fillcolor="#daf0e5",
+		label="B312
+L151",
+		shape=diamond];
+	205 -> 312	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	212	[fillcolor="#daf0e5",
+		label="B212
+L95–94"];
+	206 -> 212	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	215	[fillcolor="#daf0e5",
+		label="B215
+L96",
+		shape=diamond];
+	206 -> 215	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	212 -> 312	[color="#207853",
+		penwidth=1.5];
+	221	[fillcolor="#f4f6f8",
+		label="B221
+L97–96"];
+	215 -> 221	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	224	[fillcolor="#daf0e5",
+		label="B224
+L100–104",
+		shape=diamond];
+	215 -> 224	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	221 -> 312	[color="#8292a1",
+		style=dashed];
+	239	[fillcolor="#daf0e5",
+		label="B239
+L105–104"];
+	224 -> 239	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	242	[fillcolor="#daf0e5",
+		label="B242
+L108–116",
+		shape=diamond];
+	224 -> 242	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	239 -> 312	[color="#207853",
+		penwidth=1.5];
+	255	[fillcolor="#f4f6f8",
+		label="B255
+L117–116"];
+	242 -> 255	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	258	[fillcolor="#daf0e5",
+		label="B258
+L120–122",
+		shape=diamond];
+	242 -> 258	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	255 -> 312	[color="#8292a1",
+		style=dashed];
+	266	[fillcolor="#f4f6f8",
+		label="B266
+L123–126"];
+	258 -> 266	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	272	[fillcolor="#daf0e5",
+		label="B272
+L126",
+		shape=diamond];
+	258 -> 272	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	266 -> 272	[color="#8292a1",
+		style=dashed];
+	275	[fillcolor="#daf0e5",
+		label="B275
+L127–126"];
+	272 -> 275	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	278	[fillcolor="#f4f6f8",
+		label="B278
+L128",
+		shape=diamond];
+	272 -> 278	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	286	[fillcolor="#daf0e5",
+		label="B286
+L135–141",
+		shape=diamond];
+	275 -> 286	[color="#207853",
+		penwidth=1.5];
+	281	[fillcolor="#f4f6f8",
+		label="B281
+L129–128"];
+	278 -> 281	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	284	[fillcolor="#f4f6f8",
+		label="B284
+L131–135"];
+	278 -> 284	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	281 -> 286	[color="#8292a1",
+		style=dashed];
+	284 -> 286	[color="#8292a1",
+		style=dashed];
+	308	[fillcolor="#f4f6f8",
+		label="B308
+L142–151"];
+	286 -> 308	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	286 -> 312	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	308 -> 312	[color="#8292a1",
+		style=dashed];
+	315	[fillcolor="#daf0e5",
+		label="B315
+L153–169",
+		shape=diamond];
+	312 -> 315	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	312 -> 377	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	323	[fillcolor="#f4f6f8",
+		label="B323
+L170–169"];
+	315 -> 323	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	328	[fillcolor="#daf0e5",
+		label="B328
+L173–185",
+		shape=diamond];
+	315 -> 328	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	323 -> 377	[color="#8292a1",
+		style=dashed];
+	344	[fillcolor="#daf0e5",
+		label="B344
+L187–190"];
+	328 -> 344	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	354	[fillcolor="#f4f6f8",
+		label="B354
+L194–199",
+		shape=diamond];
+	328 -> 354	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	2147483645	[fillcolor="#f4f6f8",
+		label=KELUAR];
+	344 -> 2147483645	[color="#8292a1",
+		style=dashed];
+	365	[fillcolor="#f4f6f8",
+		label="B365
+L200–202",
+		shape=diamond];
+	354 -> 365	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	354 -> 377	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	373	[fillcolor="#f4f6f8",
+		label="B373
+L203–213"];
+	365 -> 373	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	365 -> 377	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	373 -> 377	[color="#8292a1",
+		style=dashed];
+	382	[fillcolor="#daf0e5",
+		label="B382
+L258–264"];
+	377 -> 382	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	391	[fillcolor="#daf0e5",
+		label="B391
+L264–283",
+		shape=diamond];
+	377 -> 391	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	382 -> 391	[color="#207853",
+		penwidth=1.5];
+	396	[fillcolor="#daf0e5",
+		label="B396
+L283"];
+	391 -> 396	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	398	[fillcolor="#daf0e5",
+		label="B398
+L283"];
+	391 -> 398	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	399	[fillcolor="#daf0e5",
+		label="B399
+L283–290",
+		shape=diamond];
+	396 -> 399	[color="#207853",
+		penwidth=1.5];
+	398 -> 399	[color="#207853",
+		penwidth=1.5];
+	405	[fillcolor="#f4f6f8",
+		label="B405
+L290"];
+	399 -> 405	[color="#8292a1",
+		label=c1,
+		style=dashed];
+	407	[fillcolor="#daf0e5",
+		label="B407
+L290"];
+	399 -> 407	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	408	[fillcolor="#daf0e5",
+		label="B408
+L290–320",
+		shape=diamond];
+	405 -> 408	[color="#8292a1",
+		style=dashed];
+	407 -> 408	[color="#207853",
+		penwidth=1.5];
+	420	[fillcolor="#daf0e5",
+		label="B420
+L320"];
+	408 -> 420	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	423	[fillcolor="#daf0e5",
+		label="B423
+L320",
+		shape=diamond];
+	408 -> 423	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	420 -> 423	[color="#207853",
+		penwidth=1.5];
+	424	[fillcolor="#daf0e5",
+		label="B424
+L321–322"];
+	423 -> 424	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	462	[fillcolor="#daf0e5",
+		label="B462
+L334–413"];
+	423 -> 462	[color="#8292a1",
+		label=c2,
+		style=dashed];
+	456	[fillcolor="#daf0e5",
+		label="B456
+L322",
+		shape=diamond];
+	424 -> 456	[color="#207853",
+		penwidth=1.5];
+	428	[fillcolor="#daf0e5",
+		label="B428
+L323–326",
+		shape=diamond];
+	442	[fillcolor="#daf0e5",
+		label="B442
+L326"];
+	428 -> 442	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	444	[fillcolor="#daf0e5",
+		label="B444
+L326"];
+	428 -> 444	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	445	[fillcolor="#daf0e5",
+		label="B445
+L326–322"];
+	442 -> 445	[color="#207853",
+		penwidth=1.5];
+	444 -> 445	[color="#207853",
+		penwidth=1.5];
+	445 -> 456	[color="#207853",
+		penwidth=1.5];
+	456 -> 428	[color="#207853",
+		label=c1,
+		penwidth=1.5];
+	460	[fillcolor="#daf0e5",
+		label="B460
+L332–334"];
+	456 -> 460	[color="#207853",
+		label=c2,
+		penwidth=1.5];
+	460 -> 462	[color="#207853",
+		penwidth=1.5];
+	462 -> 2147483645	[color="#8292a1",
+		style=dashed];
+}
