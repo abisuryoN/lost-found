@@ -1,17 +1,14 @@
 # Bukti halaman GitHub
 
-Ambil bukti dari halaman public repository pada sesi browser tanpa login. Periksa area browser yang terekam dan gunakan halaman repository yang sebenarnya.
+Screenshot asli diambil dengan Chrome pada sesi tanpa login. Halaman menampilkan repository public, source, README, branch, commit, dan aktivitas kolaborasi pada saat pengambilan bukti.
 
-| Bukti | Halaman |
-| --- | --- |
-| Repository dan visibilitas | https://github.com/abisuryoN/lost-found |
-| Struktur source | https://github.com/abisuryoN/lost-found/tree/main |
-| README | https://github.com/abisuryoN/lost-found#readme |
-| Branch | https://github.com/abisuryoN/lost-found/branches |
-| Commit history | https://github.com/abisuryoN/lost-found/commits/main/ |
-| Issues | https://github.com/abisuryoN/lost-found/issues |
-| Pull Requests | https://github.com/abisuryoN/lost-found/pulls?q=is%3Apr |
-| GitHub Project | https://github.com/abisuryoN?tab=projects |
-| Dokumentasi pengujian | https://github.com/abisuryoN/lost-found/tree/main/docs/testing |
-
-Simpan PNG asli di folder ini dengan nama berurutan dari `01-repository.png` hingga `09-dokumentasi-pengujian.png`.
+| Bukti | Screenshot | Halaman GitHub |
+| --- | --- | --- |
+| Repository dan visibilitas | [01 · Repository](01-repository.png) | [Repository](https://github.com/abisuryoN/lost-found) |
+| Struktur source | [02 · Struktur](02-struktur-source.png) | [Pohon source](https://github.com/abisuryoN/lost-found/tree/main) |
+| README | [03 · README](03-readme.png) | [README](https://github.com/abisuryoN/lost-found#readme) |
+| Branch | [04 · Branch](04-branch.png) | [Daftar branch](https://github.com/abisuryoN/lost-found/branches/all) |
+| Commit history | [05 · Commit history](05-commit-history.png) | [Commit history](https://github.com/abisuryoN/lost-found/commits/main/) |
+| Issues | [06 · Issues](06-issues.png) | [Issues](https://github.com/abisuryoN/lost-found/issues) |
+| Pull Requests | [07 · Pull Requests](07-pull-requests.png) | [Pull Requests yang sudah ditutup](https://github.com/abisuryoN/lost-found/pulls?q=is%3Apr+is%3Aclosed) |
+| Dokumentasi pengujian | [09 · Dokumentasi pengujian](09-dokumentasi-pengujian.png) | [Dokumentasi pengujian](https://github.com/abisuryoN/lost-found/tree/main/docs/testing) |
